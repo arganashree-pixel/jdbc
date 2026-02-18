@@ -1,8 +1,14 @@
 {
-    "java.project.sourcePaths": ["src"],
-    "java.project.outputPath": "bin",
-    "java.project.referencedLibraries": [
-        "lib/**/*.jar",
-        "c:\\Users\\USER\\Downloads\\mysql-connector-j-9.6.0\\mysql-connector-j-9.6.0.jar"
-    ]
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.referencedLibraries": {
+        "include": [
+            "jdbc\\lib\\jar\\mysql-connector-j-9.6.0.jar",
+            "c:\\Users\\USER\\OneDrive\\Desktop\\jdbc_project\\jdbc\\lib\\jar\\mysql-connector-j-9.6.0.jar"
+        ],
+        "exclude": [
+            "jdbc/lib/jar/mysql-connector-j-9.6.0.jar"
+        ]
+    }
 }
